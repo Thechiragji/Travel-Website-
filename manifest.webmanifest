@@ -1,0 +1,10 @@
+{
+  "name": "Chirag Habit Tracker",
+  "short_name": "Chirag Habit",
+  "description": "Build daily habits, track streaks, manage priorities, and stay focused.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#3b5bdb",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
